@@ -1,5 +1,3 @@
-# hri100hristov
-
 * [Public app](https://hri100hristov.github.io/)
 * [Administration](https://hri100hristov.github.io/admin/)
 
